@@ -128,8 +128,8 @@ export default function App() {
         <div className="glow-pulse absolute bottom-28 right-[18%] text-3xl text-amber-300/70">❤</div>
       </div>
 
-      <main className="relative mx-auto flex min-h-screen w-full max-w-7xl items-center px-6 py-10 sm:px-10 lg:px-12">
-        <div className="grid w-full items-center gap-10 lg:grid-cols-[1.08fr_0.92fr]">
+      <main className="relative mx-auto flex min-h-screen w-full max-w-[1440px] items-center px-6 py-10 sm:px-10 lg:px-12">
+        <div className="grid w-full items-center gap-10 lg:grid-cols-[minmax(0,1.22fr)_minmax(0,0.78fr)]">
           <section className="space-y-8">
             <div className="inline-flex items-center gap-2 rounded-full border border-rose-200/70 bg-white/70 px-4 py-2 text-sm font-medium text-rose-500 shadow-sm backdrop-blur-sm">
               <span className="h-2 w-2 rounded-full bg-rose-400" />
@@ -153,7 +153,7 @@ export default function App() {
               </p>
             </div>
 
-            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+            <div className="grid gap-4 sm:grid-cols-2">
               {details.map((item) => (
                 <InfoCard key={item.label} icon={item.icon} label={item.label} value={item.value} />
               ))}
@@ -202,7 +202,7 @@ export default function App() {
               </div>
             </div>
 
-            <div className="grid gap-4 md:grid-cols-3">
+            <div className="grid gap-4 md:grid-cols-2 2xl:grid-cols-3">
               {steps.map((item) => (
                 <StepCard key={item.step} step={item.step} title={item.title} text={item.text} />
               ))}
@@ -290,7 +290,7 @@ export default function App() {
                   </svg>
                 </div>
 
-                <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                <div className="mt-5 grid gap-3 2xl:grid-cols-2">
                   <div className="rounded-3xl border border-rose-100 bg-white/80 p-4 shadow-sm">
                     <p className="text-sm font-medium text-slate-500">Ориентир</p>
                     <p className="mt-2 text-base font-semibold text-slate-900">
